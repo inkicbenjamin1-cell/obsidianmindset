@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Obsidian Mindset of Becoming | Dorian Hale</title>
+
+<meta name="description"
+content="Obsidian Mindset of Becoming is a forbidden doctrine for those who refuse to stay ordinary. Master discipline, identity transformation, and psychological resilience.">
+
+<meta name="keywords"
+content="obsidian mindset of becoming, dorian hale, discipline, mindset, self improvement, identity transformation">
+
+<meta property="og:title" content="Obsidian Mindset of Becoming">
+<meta property="og:description" content="A forbidden doctrine for those who refuse to stay ordinary.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-book">
+
+        <img
+        src="images/obsidian-cover.webp"
+        alt="Obsidian Mindset of Becoming Book Cover">
+
+    </div>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            DORIAN HALE
+        </p>
+
+        <h1>
+            OBSIDIAN<br>
+            MINDSET OF<br>
+            BECOMING
+        </h1>
+
+        <p class="hero-subtitle">
+            The forbidden doctrine for those who refuse to stay ordinary.
+        </p>
+
+        <p class="hero-description">
+            Break your old identity. Rebuild your inner foundation.
+            Become the version of yourself that pressure cannot touch.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+            href="https://shop.beacons.ai/dorianhale/4929b91c-64da-4a86-9979-a20d9144b964"
+            target="_blank"
+            class="btn btn-primary">
+            GET THE BOOK
+            </a>
+
+            <a
+            href="#bundle"
+            class="btn btn-secondary">
+            VIEW BUNDLE
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- THIS IS NOT MOTIVATION -->
+
+<section class="section fade-in">
+
+    <h2>
+        This Is Not Motivation
+    </h2>
+
+    <p class="large-text">
+
+        Obsidian Mindset of Becoming is not a motivation book.
+
+        It’s a forbidden doctrine for those who refuse to stay ordinary.
+
+    </p>
+
+    <p>
+
+        Inside these pages you will not find comfort —
+        you will find the psychological architecture required
+        to break your old identity, rebuild your inner foundation,
+        master your emotions, and rise into a version of yourself
+        that pressure cannot touch.
+
+    </p>
+
+    <p>
+
+        This book is for people who feel the pull of a greater self,
+        who sense a future identity waiting behind the walls
+        of who they used to be.
+
+    </p>
+
+</section>
+
+<!-- WHAT YOU WILL LEARN -->
+
+<section class="section fade-in">
+
+    <h2>
+        What You Will Learn
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            Dismantle the weaker self
+        </div>
+
+        <div class="card">
+            Build discipline without force
+        </div>
+
+        <div class="card">
+            Control emotion without suppression
+        </div>
+
+        <div class="card">
+            Think like someone who cannot be broken
+        </div>
+
+        <div class="card">
+            Command your mind instead of negotiating with it
+        </div>
+
+        <div class="card">
+            Become the person your destiny requires
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote-section fade-in">
+
+    <blockquote>
+
+        “The person you want to become already exists.
+        The old version of you is simply standing in the way.”
+
+    </blockquote>
+
+</section>
+
+<!-- BUNDLE -->
+
+<section id="bundle" class="bundle-section fade-in">
+
+    <h2>
+        The Dorian Hale Collection
+    </h2>
+
+    <p class="bundle-subtitle">
+        Master the inner self. Master the social self.
+    </p>
+
+    <div class="bundle-books">
+
+        <img
+        src="images/obsidian-cover.webp"
+        alt="Obsidian Mindset of Becoming">
+
+        <span class="plus">
+            +
+        </span>
+
+        <img
+        src="images/charisma-cover.webp"
+        alt="The Black Book of Charisma">
+
+    </div>
+
+    <div class="bundle-content">
+
+        <h3>
+            Bundle & Save 25%
+        </h3>
+
+        <p>
+
+            One teaches transformation.
+
+            One teaches influence.
+
+            Together they create presence.
+
+        </p>
+
+        <a
+        href="https://shop.beacons.ai/dorianhale/4929b91c-64da-4a86-9979-a20d9144b964"
+        target="_blank"
+        class="btn btn-primary">
+        GET THE BUNDLE
+        </a>
+
+    </div>
+
+</section>
+
+<!-- AUTHOR -->
+
+<section class="author-section fade-in">
+
+    <h2>
+        Dorian Hale
+    </h2>
+
+    <p>
+
+        Dorian Hale writes for those who refuse mediocrity
+        and seek deliberate transformation through discipline,
+        identity reconstruction, and psychological mastery.
+
+    </p>
+
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="final-cta">
+
+    <h2>
+        OBSIDIAN MINDSET OF BECOMING
+    </h2>
+
+    <p>
+        Become who you were meant to be.
+    </p>
+
+    <a
+    href="https://shop.beacons.ai/dorianhale/4929b91c-64da-4a86-9979-a20d9144b964"
+    target="_blank"
+    class="btn btn-primary">
+    GET THE BOOK
+    </a>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
